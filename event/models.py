@@ -37,10 +37,16 @@ class User(AbstractUser):
 
 class Event(models.Model):
     CATEGORY_CHOICES = (
+        ('music', 'Music'),
+        ('tech', 'Tech'),
+        ('business', 'Business'),
         ('conference', 'Conference'),
         ('concert', 'Concert'),
         ('workshop', 'Workshop'),
         ('sports', 'Sports'),
+        ('college_fest', 'College Fest'),
+        ('gaming', 'Gaming'),
+        ('food_festival', 'Food Festival'),
         ('festival', 'Festival'),
         ('other', 'Other'),
     )

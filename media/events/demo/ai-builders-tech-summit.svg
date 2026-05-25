@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+  <rect width="1200" height="720" fill="#111827"/>
+  <rect x="60" y="60" width="1080" height="600" rx="36" fill="#0ea5e9" opacity="0.24"/>
+  <circle cx="1010" cy="140" r="120" fill="#0ea5e9" opacity="0.36"/>
+  <circle cx="180" cy="600" r="150" fill="#ffffff" opacity="0.08"/>
+  <text x="90" y="150" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#ffffff">Tech</text>
+  <text x="90" y="330" font-family="Arial, sans-serif" font-size="68" font-weight="800" fill="#ffffff">AI Builders Tech Summit</text>
+  <text x="90" y="430" font-family="Arial, sans-serif" font-size="30" fill="#dbeafe">BookMyEvent Demo #2</text>
+</svg>
